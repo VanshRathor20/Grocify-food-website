@@ -30,7 +30,7 @@ const category = [
 const Category = () => {
     const renderCards = category.map(i => {
       return (
-        <div key={i.id} className="flex-1 basis-[300px] mt-25">
+        <div key={i.id} className="flex-1 basis-[300px] mt-20 ">
           {/* Card Image */}
           <div className="min-h-[30vh] w-full relative -mb-15">
             <img className="absolute bottom-0" src={i.image} alt={i.title} />
@@ -48,7 +48,7 @@ const Category = () => {
     });
 
   return (
-    <section className='max-w-1400px] mx-auto px-10 py-20'>
+    <section className='max-w-[1400px] mx-auto px-10 py-20'>
         
         <Heading highlight="Shop" content="by Category"></Heading>
 
@@ -63,4 +63,3 @@ const Category = () => {
 }
 
 export default Category
-

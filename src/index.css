@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+::selection {
+  background: #ff7c00;
+  color: white;
+}
+
+* {
+  scroll-behavior: smooth;
+  /* border:2px solid red; */
+}
+
+/* top button */
+/* import { IoIosArrowUp } from "react-icons/io"; */
+/* <button id='top' className="bg-gradient-to-b from-orange-400 to-orange-500 text-white p-3 text-3xl rounded-lg z-10 absolute right-0 ">
+        <a href="Home">
+          <IoIosArrowUp />
+        </a>
+      </button> */

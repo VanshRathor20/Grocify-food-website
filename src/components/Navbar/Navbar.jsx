@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState,useEffect } from "react";
 import { IoHeartSharp } from "react-icons/io5";
 import { HiMiniShoppingBag } from "react-icons/hi2";
 import { IoSearch } from "react-icons/io5";
@@ -8,13 +8,28 @@ import { IoMenu } from "react-icons/io5";
 
 const Navbar = () => {
   const [showmenu, setshowmenu] = useState(false);
+  const [isScrolled, setisScrolled] = useState(false)
+
   const toggleMenu = () => {
     setshowmenu(!showmenu);
   };
+
+  useEffect(()=>{
+    const handleScroll=()=>{
+      setisScrolled(window.scrollY > 10)
+    }
+    window.addEventListener("scroll", handleScroll);
+    // return()=>window.remove.addEventListener("scroll", handleScroll);
+
+  },[])
+
+
   return (
     <>
-      <header>
-        <nav className="bg-white max-w-[1400px] mx-auto md:h-[14vh] h-[10vh]  px-10 flex justify-between items-center fixed top-0 left-0 right-0 z-50">
+      <header >
+        <nav
+          className={`bg-white max-w-[1400px] mx-auto md:h-[14vh] h-[10vh]  px-10 flex justify-between items-center fixed top-0 left-0 right-0 z-50 `}
+        >
           {/* LOGO */}
           <a className="font-bold text-3xl" href="#">
             Gr<span className="text-orange-500 uppercase">O</span>cify
@@ -84,8 +99,11 @@ const Navbar = () => {
               className="text-3xl md:hidden text-zinc-800 "
               href="#"
             >
-              {showmenu?<MdOutlineRestaurantMenu></MdOutlineRestaurantMenu>:<IoMenu></IoMenu>}
-              
+              {showmenu ? (
+                <MdOutlineRestaurantMenu></MdOutlineRestaurantMenu>
+              ) : (
+                <IoMenu></IoMenu>
+              )}
             </a>
           </div>
 
