@@ -1,17 +1,36 @@
 import React from 'react'
 import Home from './components/Home/Home'
-import { createBrowserRouter } from 'react-router-dom'
+import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import Fruits from './components/Fruits/Fruits';
+import Dairy from './components/Dairy/Dairy';
+import SeaFood from './components/SeaFood/SeaFood';
+import Products from './components/Products/Products';
 
 const App = () => {
-  // const rouer=createBrowserRouter({
-  //   path:'/',
-  //   element:  
-  // })
-  return (
-    <>
-      <Home></Home>
-    </>
-  )
+  const router = createBrowserRouter([
+    {
+      path: "/",
+      element: <Home />,
+    },
+    {
+      path: "/fruits",
+      element: <Fruits />,
+    },
+    {
+      path: "/dairy",
+      element: <Dairy />,
+    },
+    {
+      path: "/seafood",
+      element: <SeaFood />,
+    },
+    {
+      paath:'/allproducts',
+      element:<Products/>
+    }
+  ]);
+  
+  return <RouterProvider router={router}/>
 }
 
 export default App

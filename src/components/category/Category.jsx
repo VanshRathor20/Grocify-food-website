@@ -4,6 +4,7 @@ import FruitCategory from "../../assets/fruits-and-veggies.png"
 import SeaFoodCategory from "../../assets/meat-and-seafood.png"
 import DairyCategory from "../../assets/dairy-and-eggs.png"
 import Button from '../Button/Button'
+import { Link } from 'react-router-dom'
 
 
 const category = [
@@ -12,18 +13,21 @@ const category = [
     title: "Fruits & Veggies",
     description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
     image: FruitCategory,
+    path:'/fruits'
   },
   {
     id: 2,
     title: "Meat & SeaFood",
     description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
     image: SeaFoodCategory,
+    path:'/seafood'
   },
   {
     id: 3,
     title: "Dairy & Eggs",
     description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
     image: DairyCategory,
+    path:'/dairy '
   },
 ];
 
@@ -41,7 +45,10 @@ const Category = () => {
             <p className="text-zinc-600 mt-3 mb-7 md:text-lg text-md md:leading-8 leading-6">
               {i.description}
             </p>
-            <Button content="See All" />
+            <Link
+              to={i.path}
+              className="bg-linear-to-b from-orange-400 to-orange-500 hover:scale-105 transition-all duration-300 cursor-pointer md:px-14 px-8 mt-10 text-white md:text-lg text-md font-semibold py-6 bg-orange-500 rounded-lg"
+            >See All</Link>
           </div>
         </div>
       );
