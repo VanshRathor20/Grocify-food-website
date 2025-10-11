@@ -3,7 +3,6 @@ import Heading from '../Heading/Heading'
 import FruitCategory from "../../assets/fruits-and-veggies.png"
 import SeaFoodCategory from "../../assets/meat-and-seafood.png"
 import DairyCategory from "../../assets/dairy-and-eggs.png"
-import Button from '../Button/Button'
 import { Link } from 'react-router-dom'
 
 
@@ -27,8 +26,8 @@ const category = [
     title: "Dairy & Eggs",
     description: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
     image: DairyCategory,
-    path:'/dairy '
-  },
+    path:'/dairy'
+  }
 ];
 
 const Category = () => {

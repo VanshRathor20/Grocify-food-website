@@ -14,7 +14,7 @@ import Footer from '../Footer/Footer'
 const Home = () => {
   return (
     <>
-      <Navbar></Navbar>
+      {/* <Navbar></Navbar> */}
       <Hero></Hero>
       <Category></Category>
       <Values></Values>

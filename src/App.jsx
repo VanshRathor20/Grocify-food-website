@@ -2,9 +2,11 @@ import React from 'react'
 import Home from './components/Home/Home'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import Fruits from './components/Fruits/Fruits';
+// import Dairy from './components/Dairy/Dairy';
 import Dairy from './components/Dairy/Dairy';
 import SeaFood from './components/SeaFood/SeaFood';
 import Products from './components/Products/Products';
+import AllProducts from './components/AllProducts/AllProducts';
 
 const App = () => {
   const router = createBrowserRouter([
@@ -25,9 +27,13 @@ const App = () => {
       element: <SeaFood />,
     },
     {
-      paath:'/allproducts',
-      element:<Products/>
-    }
+      path: "/products",
+      element: <Products />,
+    },
+    {
+      path: "/allproducts",
+      element: <AllProducts />,
+    },
   ]);
   
   return <RouterProvider router={router}/>
