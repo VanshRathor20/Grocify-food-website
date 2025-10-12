@@ -4,6 +4,7 @@ import { HiMiniShoppingBag } from "react-icons/hi2";
 import { IoSearch } from "react-icons/io5";
 import { MdOutlineRestaurantMenu } from "react-icons/md";
 import { IoMenu } from "react-icons/io5";
+import { Link } from "react-router-dom";
 
 
 const Navbar = () => {
@@ -28,12 +29,12 @@ const Navbar = () => {
     <>
       <header >
         <nav
-          className={`bg-white max-w-[1400px] mx-auto md:h-[14vh] h-[10vh]  px-10 flex justify-between items-center fixed top-0 left-0 right-0 z-50 `}
+          className={`bg-white max-w-[1400px] mx-auto md:h-[14vh] h-[10vh] px-10 flex justify-between items-center fixed top-0 left-0 right-0 z-50 `}
         >
           {/* LOGO */}
-          <a className="font-bold text-3xl" href="#">
+          <Link className="font-bold text-3xl cursor-pointer" to="/">
             Gr<span className="text-orange-500 uppercase">O</span>cify
-          </a>
+          </Link>
 
           {/* Desktop Menu */}
           <ul className="md:flex sm:hidden gap-10 text-md items-center">

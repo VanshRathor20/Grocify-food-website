@@ -1,9 +1,17 @@
 import React from 'react'
+import CategoryPage from '../CategoryPage/CategoryPage'
+import bgImage from "../../assets/dairy-banner.jpg";
 
-const Dairy = () => {
+const Dairy = ()=> {
   return (
-    <div>Hello i am Dairy Product</div>
-  )
+    <div>
+      <CategoryPage
+        title="Dairy & Eggs"
+        bgImage={bgImage}
+        categories={["Dairy"]}
+      />
+    </div>
+  );
 }
 
 export default Dairy

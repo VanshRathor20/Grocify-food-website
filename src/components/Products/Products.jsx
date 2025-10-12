@@ -4,7 +4,6 @@ import { useState } from "react";
 import Cards from "../Cards/Cards";
 import ProductList from "../ProductsList/ProductsList";
 import { Link } from "react-router-dom";
-
 const Products = () => {
   const categories = ["All", "Fruits", "Vegetables", "Dairy", "SeaFood"];
   const [activeTab, setactiveTab] = useState("All");
